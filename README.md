@@ -2,7 +2,7 @@ Hi!
 ==========================
 
 My name is Andre Amor (Rodz Andrie Amor), I'm a Software Engineer at Netflix.
-*  Based in San Francisco, CA
+*  Based in New York City
 *  UMD Alumni
    * Double Degree in Computer Science and Applied Mathematics, Minor in Computational Finance
 *  You can contact me at [me@andreamor.com](mailto:me@andreamor.com)
